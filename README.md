@@ -13,3 +13,9 @@ The entrypoint is packed with the competition kit and uses the Python standard l
 ## Engine notes
 
 The readable source is kept beside the packed entrypoint; the shipped main.py is its kit-packed form. In practice trials the engine scores a mean Elo of about 1327, above the node-32k house engine.
+
+## Running the engine
+
+Launch `main.py` with Python 3.13.
+Set `MAKEFUN_ENV_URL` to the address of the game server.
+The search budgets work in fixed node counts and never reads the clock, so move choices are deterministic.
