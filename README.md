@@ -1,3 +1,7 @@
+[![make.fun bounty](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+![entry rank](https://make.fun/badge/tiny-checkers-01-run-20261201/matthewbrown19/tiny-checkers/rank.svg)
+![entry reward](https://make.fun/badge/tiny-checkers-01-run-20261201/matthewbrown19/tiny-checkers/reward.svg)
+
 # Tiny Checkers
 
 A deterministic English draughts engine for make.fun’s December 2026 Tiny Checkers competition. Run `python3 main.py` with Python 3.13 and the game server in `MAKEFUN_ENV_URL`.
